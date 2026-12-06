@@ -9,7 +9,7 @@
     "prettier:fix": "prettier --write ."
   },
   "devDependencies": {
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "prettier-plugin-sort-json": "4.3.0"
   }
 }
